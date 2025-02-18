@@ -7,8 +7,7 @@ use crate::{
 };
 
 use super::{
-    capture, check_params, check_returns, extract_comment, extract_params, Definition, Identifier,
-    Validate,
+    capture, check_params, extract_comment, extract_params, Definition, Identifier, Validate,
 };
 
 #[derive(Debug, Clone)]
