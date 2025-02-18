@@ -1,5 +1,3 @@
-use std::ops::RangeBounds;
-
 use slang_solidity::cst::{NonterminalKind, Query, QueryMatch, TextRange};
 
 use crate::{
