@@ -10,5 +10,6 @@ fn test_fuzzers() {
         "./test-data/Fuzzers.sol",
         &ValidationOptions::builder().inheritdoc(false).build(),
         true,
+        true
     ));
 }
